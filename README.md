@@ -5,7 +5,8 @@
 ### Художник-самоучка из Владивостока · Иллюстрация · Дизайн · Комиксы
 
 
-![Uploading 45674.png…]()
+<img width="2048" height="768" alt="45674" src="https://github.com/user-attachments/assets/98e44256-2348-4c5a-a57f-db71449c3052" />
+
 
 
 
