@@ -21,9 +21,13 @@
 ### 🔗 Мои ссылки
 
 [![VK](https://img.shields.io/badge/VK-insparrow-0077FF?style=for-the-badge&logo=vk&logoColor=white)](https://vk.com/insparrow)
+
 [![VK Sansevieria](https://img.shields.io/badge/VK-sansevieria-0077FF?style=for-the-badge&logo=vk&logoColor=white)](https://vk.com/sansevieria)
+
 [![Instagram](https://img.shields.io/badge/Instagram-insparrow__arty-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/insparrow_arty?igshid=peb37xlkef38)
+
 [![TikTok](https://img.shields.io/badge/TikTok-@insparrow__arty-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://tiktok.com/@insparrow_arty)
+
 [![Behance](https://img.shields.io/badge/Behance-INSPARROW-1769FF?style=for-the-badge&logo=behance&logoColor=white)](https://www.behance.net/4bcb1d56)
 
 ---
