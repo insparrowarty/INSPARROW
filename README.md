@@ -66,7 +66,7 @@ My main creative tool is **Procreate** on iPad.
 
 ### Comic & Manga
 
-<img src="assets/assets/works/comic-page-01.JPG" width="70%" alt="Comic Page 01"/>
+<img src="assets/assets/works/comic-page-01.jpg" width="70%" alt="Comic Page 01"/>
 <img src="assets/assets/works/comic-page-02.JPG" width="70%" alt="Comic Page 02"/>
 
 ### Digital Illustration
