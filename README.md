@@ -56,25 +56,27 @@ My main creative tool is **Procreate** on iPad.
 ---
 
 
+
 ## 🪶 SELECTED WORKS
 
 ### Character Design
 
-<img src="assets/works/character-design-01.jpg" width="70%" alt="Character Design"/>
+<img src="assets/assets/works/character-design-01.JPG" width="70%" alt="Character Design"/>
 
 ### Comic & Manga
 
-<img src="assets/works/comic-page-01.jpg" width="70%" alt="Comic Page 01"/>
-<img src="assets/works/comic-page-02.jpg" width="70%" alt="Comic Page 02"/>
+<img src="assets/assets/works/comic-page-01.JPG" width="70%" alt="Comic Page 01"/>
+<img src="assets/assets/works/comic-page-02.JPG" width="70%" alt="Comic Page 02"/>
 
 ### Digital Illustration
 
-<img src="assets/works/illustration-01.png" width="70%" alt="Digital Illustration 01"/>
-<img src="assets/works/illustration-02.png" width="70%" alt="Digital Illustration 02"/>
+<img src="assets/assets/works/illustration-01.JPG" width="70%" alt="Digital Illustration 01"/>
+<img src="assets/assets/works/illustration-02.JPG" width="70%" alt="Digital Illustration 02"/>
 
 ### Book Cover
 
-<img src="assets/works/book-cover-01.png" width="70%" alt="Book Cover Illustration"/>
+<img src="assets/assets/works/book-cover-01.JPG" width="70%" alt="Book Cover Illustration"/>
+
 
 ---
 
