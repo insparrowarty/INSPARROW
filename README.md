@@ -23,7 +23,7 @@
 
 ## 🖤 ABOUT THE ARTIST
 
-Hi! I'm Inna, a digital artist and illustrator from Vladivostok, Russia.
+Hi! I'm Inna Shcherbakova, a digital artist and illustrator from Vladivostok, Russia.
 
 Working under the name **INSPARROW**, I create digital illustrations, fan art, original characters, comics, book covers and postcards.
 
@@ -35,7 +35,7 @@ My main creative tool is **Procreate** on iPad.
 
 ### О художнике
 
-Привет! Я Инна, цифровой художник и иллюстратор из Владивостока.
+Привет! Я Инна Щербакова, цифровой художник и иллюстратор из Владивостока.
 
 Под псевдонимом INSPARROW я создаю иллюстрации, фан-арт, оригинальных персонажей, комиксы, книжные обложки и открытки.
 
