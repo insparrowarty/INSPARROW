@@ -1,158 +1,84 @@
+
 <div align="center">
 
-# INSPARROW (Инна Щербакова)
-
-### Художник-самоучка из Владивостока · Иллюстрация · Дизайн · Комиксы
+<img width="2172" height="724" alt="INSPARROW_" src="https://github.com/user-attachments/assets/a5b16f10-2b4e-4102-a7bd-b1923d49332f" />
 
 
-<img width="2048" height="768" alt="45674" src="https://github.com/user-attachments/assets/98e44256-2348-4c5a-a57f-db71449c3052" />
+# INSPARROW
 
+### DIGITAL ARTIST · ILLUSTRATOR · COMIC ARTIST
 
+**DARK WORLDS. LIVING STORIES.**
 
+*Creating characters, building worlds, telling stories.*
 
-
+[![VK](https://img.shields.io/badge/VK-insparrow-0077FF?style=for-the-badge&logo=vk&logoColor=white)](https://vk.com/insparrow)
+[![Instagram](https://img.shields.io/badge/Instagram-insparrow__arty-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/insparrow_arty)
+[![Behance](https://img.shields.io/badge/Behance-INSPARROW-1769FF?style=for-the-badge&logo=behance&logoColor=white)](https://www.behance.net/4bcb1d56)
+[![TikTok](https://img.shields.io/badge/TikTok-@insparrow__arty-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://tiktok.com/@insparrow_arty)
 
 </div>
 
 ---
 
-### 👋 Обо мне
+## 🖤 ABOUT THE ARTIST
 
-Я — независимый художник **INSPARROW** (Инна Щербакова) из **Владивостока**. Рисую в **Procreate**. Создаю иллюстрации, дизайны и авторские комиксы. В своей работе не использую искусственный интеллект — только традиционные и цифровые техники рисования.
+Hi! I'm Inna, a digital artist and illustrator from Vladivostok, Russia.
 
-- 🎨 **Стиль:** Иллюстрация, дизайн, комиксы
-- 📍 **Локация:** Владивосток, Россия
-- 💻 **Инструменты:** Procreate
+Working under the name **INSPARROW**, I create digital illustrations, fan art, original characters, comics, book covers and postcards.
 
----
+I'm passionate about character design, dark fantasy, visual storytelling and creating atmospheric worlds.
 
-### 🔗 Мои ссылки
+My art combines expressive characters, cinematic lighting, dramatic compositions and emotional storytelling.
 
-[![VK](https://img.shields.io/badge/VK-insparrow-0077FF?style=for-the-badge&logo=vk&logoColor=white)](https://vk.com/insparrow)
+My main creative tool is **Procreate** on iPad.
 
-[![VK Sansevieria](https://img.shields.io/badge/VK-sansevieria-0077FF?style=for-the-badge&logo=vk&logoColor=white)](https://vk.com/sansevieria)
+### О художнике
 
-[![Instagram](https://img.shields.io/badge/Instagram-insparrow__arty-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/insparrow_arty?igshid=peb37xlkef38)
+Привет! Я Инна, цифровой художник и иллюстратор из Владивостока.
 
-[![TikTok](https://img.shields.io/badge/TikTok-@insparrow__arty-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://tiktok.com/@insparrow_arty)
+Под псевдонимом INSPARROW я создаю иллюстрации, фан-арт, оригинальных персонажей, комиксы, книжные обложки и открытки.
 
-[![Behance](https://img.shields.io/badge/Behance-INSPARROW-1769FF?style=for-the-badge&logo=behance&logoColor=white)](https://www.behance.net/4bcb1d56)
+Люблю создавать выразительных персонажей, атмосферные миры и рассказывать истории через визуальные образы.
 
 ---
 
-### 🖼️ Портфолио
+## ✦ CREATIVE FIELDS
 
-
-### 1. Небесная элегантность
-
-<img width="2133" height="2560" alt="photo_5224514733187212030_w" src="https://github.com/user-attachments/assets/1e44de78-c3d0-4cd8-a020-f10709291074" />
-
-- **Стиль:** Фэнтези, аниме-иллюстрация.
-- **Цвета:** Глубокий ночной синий, черный, золотой, небесно-голубой.
-- **Атмосфера:** Умиротворяющая, мистическая, роскошная.
-- **Описание:** Элегантный женский персонаж на фоне ночного неба с парящими фонарями. Акцент на сложный крой темного платья с золотой вышивкой и развевающиеся волосы. Осенняя, сказочная атмосфера.
+- Digital Illustration
+- Fan Art
+- Original Character Design
+- Comic & Manga Art
+- Book Cover Illustration
+- Postcards & Prints
+- Visual Storytelling
 
 ---
 
-### 2. Пересечение миров
+## 🪶 SELECTED WORKS
 
-<img width="2560" height="1726" alt="photo_5224514733187212031_w" src="https://github.com/user-attachments/assets/64947b10-5f63-4a8a-a50f-5c4fbff99bdd" />
+*An evolving collection of my illustrations and creative projects.*
 
-- **Стиль:** Городское фэнтези, книжная иллюстрация, дизайн персонажей.
-- **Цвета:** Космический синий, фиолетовый, холодный серый, акценты алого (дракон).
-- **Атмосфера:** Эпичная, загадочная, приключенческая.
-- **Описание:** Многофигурная композиция, объединяющая средневековый замок и современный мегаполис. Герои с драконом на фоне звездного неба и полной луны. История о магии в современном мире.
+<!-- Add your artwork images here -->
 
 ---
 
-### 3. Демоница в золотых цепях
+## ⚒ TOOLS
 
-<img width="1920" height="2560" alt="photo_5224514733187212032_w" src="https://github.com/user-attachments/assets/d21ff190-0f80-4f01-b017-b9ec85cba61e" />
-
-- **Стиль:** Дарк-фэнтези, портрет.
-- **Цвета:** Контраст жгучего оранжевого/янтарного и глубокого синего/черного.
-- **Атмосфера:** Магнетическая, дерзкая, опасная.
-- **Описание:** Портрет демоницы с синими рогами и светящимися глазами. Драгоценные металлы, цепи, светящаяся бабочка и темная кожа создают яркий визуальный контраст. Сильная и притягательная работа.
-
----
-
-### 4. Танец среди звезд
-
-<img width="1287" height="1795" alt="photo_5224514733187212033_w" src="https://github.com/user-attachments/assets/710616c7-3659-42b4-b749-7d92d4d91147" />
-
-- **Стиль:** Высокое фэнтези, романтическая иллюстрация.
-- **Цвета:** Розово-фиолетовые облака, ночной синий, черный, серебристый.
-- **Атмосфера:** Романтичная, волшебная, воздушная.
-- **Описание:** Эльф и девушка с татуировками в чувственном танце на фоне ночного неба и розовых облаков. Плавные линии, блеск платья и детализированные узоры на коже. Истинное волшебство.
+- Procreate
+- Digital Painting
+- Character Design
+- Illustration
+- Comic Art
 
 ---
 
-### 5. Свет и Тьма
+<div align="center">
 
-<img width="1500" height="2000" alt="photo_5224514733187212034_w" src="https://github.com/user-attachments/assets/7230d7ac-9006-49c9-8423-8af7bc197340" />
+### INSPARROW
 
-- **Стиль:** Драматическое фэнтези, романтизм.
-- **Цвета:** Контрастные — белоснежный, угольно-черный, огненно-рыжий, фиолетовый.
-- **Атмосфера:** Интимная, драматичная, мистическая.
-- **Описание:** Близкий контакт двух противоположностей: персонаж с длинными белыми волосами в темном одеянии и девушка с рыжими волосами в белом платье. Звездный фон подчеркивает их связь и тайну.
+*Every world begins with an idea.*
 
----
+**Thanks for visiting my creative space.**
 
-### 6. Аристократ с драгоценностями
-
-<img width="1920" height="2560" alt="photo_5224514733187212035_w" src="https://github.com/user-attachments/assets/bda4a83e-be25-4d72-b05b-ebbe828d4d8e" />
-
-- **Стиль:** Аниме, портретная иллюстрация.
-- **Цвета:** Изумрудный, черный, белый, акценты пурпурного (камни).
-- **Атмосфера:** Загадочная, благородная, с ноткой высокомерия.
-- **Описание:** Крупный план мужского персонажа с двухцветными (черно-белыми) волосами и кристаллом во лбу. Детализированные бусы и сложный крой одежды. Уверенный взгляд и аристократичная подача.
-
----
-
-### 7. Отдых в воде
-
-<img width="2560" height="2052" alt="photo_5224514733187212036_w" src="https://github.com/user-attachments/assets/48df2d77-1f8f-407d-8dba-fc88d2607153" />
-
-- **Стиль:** Аниме, эстетичная иллюстрация, semi-realism.
-- **Цвета:** Нежно-розовый (сакура), лазурный, телесный, блики солнца.
-- **Атмосфера:** Чувственная, спокойная, летняя.
-- **Описание:** Персонаж, лежащий на воде в окружении ветвей цветущей сакуры. Красивая работа с преломлением света в воде, рябью и лепестками. Идеальная передача ощущения покоя и тепла.
-
----
-
-### 8. Лесная нимфа
-
-<img width="1707" height="2560" alt="photo_5224514733187212037_w" src="https://github.com/user-attachments/assets/1443ea03-c705-4766-a6cf-c071af115700" />
-
-- **Стиль:** Природное фэнтези, сказочная иллюстрация.
-- **Цвета:** Природные — изумрудный, болотный, древесный, белый.
-- **Атмосфера:** Меланхоличная, тихая, уединенная.
-- **Описание:** Девушка в простом светлом платье сидит на ветвях склонившейся ивы над лесной рекой. Мягкий рассеянный свет, зелень и вода. Атмосфера тихой грусти и единения с природой.
-
----
-
-### 9. Магия сакуры
-
-<img width="1665" height="2560" alt="photo_5224514733187212038_w" src="https://github.com/user-attachments/assets/df7d1ef7-6981-455c-9926-14c79a19717c" />
-
-- **Стиль:** Аниме, фэнтези.
-- **Цвета:** Темно-фиолетовый, серебристый, электрик-синий (свечение).
-- **Атмосфера:** Волшебная, отстраненная, немного печальная.
-- **Описание:** Мужской персонаж с длинными серебряными волосами и повязкой на глазу. В руке он держит светящийся магический кристалл в форме бабочки. На фоне цветущая сакура и падающие лепестки.
-
----
-
-### 10. Повелитель теней и волк
-
-<img width="2528" height="2416" alt="12" src="https://github.com/user-attachments/assets/cc494aac-1ae2-427c-bbc2-268cc08dfcff" />
-
-- **Стиль:** Дарк-фэнтези, концепт-арт.
-- **Цвета:** Монохром (черный/темно-серый) с яркими белыми светящимися элементами.
-- **Атмосфера:** Агрессивная, мощная, мрачная.
-- **Описание:** Динамичный персонаж в черной одежде и маске с зубами. Вокруг него вьется светящийся призрачный волк, а в руках — белая магия. Отличная работа со свечением и контрастом в темной палитре.
-
----
-
-### 🚀 Мои проекты
-
-
+</div>
