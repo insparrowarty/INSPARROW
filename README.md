@@ -55,27 +55,60 @@ My main creative tool is **Procreate** on iPad.
 
 ---
 
-
-
-
 ## 🪶 SELECTED WORKS
 
-### Character Design
+<table>
+<tr>
+<td align="center" width="50%">
 
-<img src="assets/assets/works/character-design-01.JPG" width="70%" alt="Character Design"/>
+**CHARACTER DESIGN**
 
-### Comic & Manga
+<img src="assets/assets/works/character-design-01.JPG" width="100%" alt="Character Design"/>
 
-<img src="assets/assets/works/comic-page-01.jpg" width="70%" alt="Comic Page 01"/>
+</td>
+<td align="center" width="50%">
 
-### Digital Illustration
+**COMIC ART — PAGE 01**
 
-<img src="assets/assets/works/illustration-01.JPG" width="70%" alt="Digital Illustration 01"/>
-<img src="assets/assets/works/illustration-02.JPG" width="70%" alt="Digital Illustration 02"/>
+<img src="assets/assets/works/comic-page-01.JPG" width="100%" alt="Comic Page 01"/>
 
-### Book Cover
+</td>
+</tr>
 
-<img src="assets/assets/works/book-cover-01.JPG" width="70%" alt="Book Cover Illustration"/>
+<tr>
+<td align="center" width="50%">
+
+**COMIC ART — PAGE 02**
+
+<img src="assets/assets/works/comic-page-02.JPG" width="100%" alt="Comic Page 02"/>
+
+</td>
+<td align="center" width="50%">
+
+**DIGITAL ILLUSTRATION — 01**
+
+<img src="assets/assets/works/illustration-01.JPG" width="100%" alt="Digital Illustration 01"/>
+
+</td>
+</tr>
+
+<tr>
+<td align="center" width="50%">
+
+**DIGITAL ILLUSTRATION — 02**
+
+<img src="assets/assets/works/illustration-02.JPG" width="100%" alt="Digital Illustration 02"/>
+
+</td>
+<td align="center" width="50%">
+
+**BOOK COVER DESIGN**
+
+<img src="assets/assets/works/book-cover-01.JPG" width="100%" alt="Book Cover"/>
+
+</td>
+</tr>
+</table>
 
 ---
 
