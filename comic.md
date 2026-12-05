@@ -7,7 +7,7 @@
 
 <div align="center">
 
-<img src="assets/assets/works/comic-page-02.JPG" width="85%" alt="A Gaze from the Ashes — Comic Page"/>
+<img src="assets/assets/works/comic-page-01.JPG" width="85%" alt="A Gaze from the Ashes — Comic Page"/>
 
 </div>
 
