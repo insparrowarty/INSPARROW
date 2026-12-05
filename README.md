@@ -21,17 +21,18 @@
 
 ---
 
+
 ## 🖤 ABOUT THE ARTIST
 
-Hi! I'm Inna Shcherbakova, a digital artist and illustrator from Vladivostok, Russia.
+### INSPARROW — Digital Artist & Visual Storyteller
 
-Working under the name **INSPARROW**, I create digital illustrations, fan art, original characters, comics, book covers and postcards.
+Hi! I'm Inna, a digital artist and illustrator working under the name **INSPARROW**.
 
-I'm passionate about character design, dark fantasy, visual storytelling and creating atmospheric worlds.
+I create illustrations, original characters and visual stories, exploring different moods, genres and artistic styles.
 
-My art combines expressive characters, cinematic lighting, dramatic compositions and emotional storytelling.
+My work includes atmospheric dark fantasy, expressive character design, manga-inspired comic art and detailed digital illustrations.
 
-My main creative tool is **Procreate** on iPad.
+I believe that every character has a story, every world has its own atmosphere, and every illustration can make someone feel something.
 
 ### О художнике
 
@@ -41,17 +42,35 @@ My main creative tool is **Procreate** on iPad.
 
 Люблю создавать выразительных персонажей, атмосферные миры и рассказывать истории через визуальные образы.
 
----
-
-## ✦ CREATIVE FIELDS
+### ✦ WHAT I DO
 
 - Digital Illustration
-- Fan Art
 - Original Character Design
+- Fan Art
 - Comic & Manga Art
 - Book Cover Illustration
+- Sticker Design
 - Postcards & Prints
 - Visual Storytelling
+
+
+### ⚒ TOOLS & WORKFLOW
+
+**Main software:** Procreate
+
+**Creative focus:** Character Design · Composition · Visual Storytelling · Digital Painting
+
+### 🪶 LET'S CONNECT
+
+I'm open to creative conversations and collaboration.
+
+- [VK](https://vk.com/insparrow)
+- [Instagram](https://instagram.com/insparrow_arty)
+- [Behance](https://www.behance.net/4bcb1d56)
+- [TikTok](https://tiktok.com/@insparrow_arty)
+
+For inquiries and collaboration, feel free to contact me through my social platforms.
+
 
 ---
 
