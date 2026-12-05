@@ -69,15 +69,6 @@ My main creative tool is **Procreate** on iPad.
 </td>
 <td align="center" width="50%">
 
-**COMIC ART — PAGE 01**
-
-<img src="assets/assets/works/comic-page-01.JPG" width="100%" alt="Comic Page 01"/>
-
-</td>
-</tr>
-
-<tr>
-<td align="center" width="50%">
 
 **COMIC ART — PAGE 02**
 
