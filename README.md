@@ -55,6 +55,18 @@ My main creative tool is **Procreate** on iPad.
 
 ---
 
+## 📖 COMIC PROJECT
+
+### Взгляд из Пепла — A Gaze from the Ashes
+
+**Dark Fantasy · Manga · Comic Adaptation**
+
+Original Story & Book Author: Евгений Хальвита  
+Comic Adaptation & Artwork: INSPARROW
+
+[Explore the project →](comic.md)
+
+---
 
 ## 🪶 SELECTED WORKS
 
