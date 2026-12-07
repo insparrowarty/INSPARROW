@@ -6,6 +6,9 @@
 
 # INSPARROW
 
+[![INSPARROW ORCID](https://img.shields.io/badge/INSPARROW-ORCID%200009--0002--8236--9268-30213D?style=for-the-badge&logo=orcid&logoColor=A6CE39&labelColor=241B35)](https://orcid.org/0009-0002-8236-9268)
+
+
 ### DIGITAL ARTIST · ILLUSTRATOR · COMIC ARTIST
 
 **DARK WORLDS. LIVING STORIES.**
