@@ -1,0 +1,32 @@
+
+cff-version: 1.2.0
+message: "If you use or reference this repository, please cite it as follows."
+title: "INSPARROW — Инна Щербакова"
+authors:
+  - family-names: "Щербакова"
+    given-names: "Инна"
+abstract: >-
+  INSPARROW is the creative identity of Inna Shcherbakova,
+  a digital artist and illustrator based in Vladivostok, Russia.
+  Her work includes digital illustration, original character design,
+  fan art, comic and manga art, book cover illustration,
+  stickers, postcards, and visual storytelling.
+  The repository presents selected creative materials and
+  the comic project "A Gaze from the Ashes".
+keywords:
+  - INSPARROW
+  - Inna Shcherbakova
+  - Инна Щербакова
+  - digital art
+  - digital illustration
+  - character design
+  - comic art
+  - manga
+  - dark fantasy
+  - visual storytelling
+  - Procreate
+  - Владивосток
+  - иллюстрация
+  - цифровое искусство
+license: GPL-3.0-or-later
+url: "https://github.com/insparrowarty/INSPARROW"
