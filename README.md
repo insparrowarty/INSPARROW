@@ -134,6 +134,13 @@ Comic Adaptation & Artwork: INSPARROW
 
 ---
 
+### CHARACTER PROJECTS
+
+[MEI — KITSUNE](mei.md)  
+Original character design · Character development · Costume design
+
+---
+
 ## ⚒ TOOLS
 
 - Procreate
