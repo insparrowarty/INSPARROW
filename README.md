@@ -96,15 +96,11 @@ Comic Adaptation & Artwork: INSPARROW
 <tr>
 <td align="center" width="50%">
 
-
 **DIGITAL ILLUSTRATION — 01**
 
 <img src="assets/assets/works/illustration-03.JPG" width="100%" alt="Digital Illustration 01"/>
 
 </td>
-</tr>
-
-<tr>
 <td align="center" width="50%">
 
 **DIGITAL ILLUSTRATION — 02**
@@ -112,36 +108,42 @@ Comic Adaptation & Artwork: INSPARROW
 <img src="assets/assets/works/illustration-04.JPG" width="100%" alt="Digital Illustration 02"/>
 
 </td>
+</tr>
+
+<tr>
 <td align="center" width="50%">
 
 **DIGITAL ILLUSTRATION — 03**
 
-<img src="assets/assets/works/illustration-05.JPG" width="100%" alt="Digital Illustration 02"/>
+<img src="assets/assets/works/illustration-05.JPG" width="100%" alt="Digital Illustration 03"/>
 
 </td>
 <td align="center" width="50%">
 
 **DIGITAL ILLUSTRATION — 04**
 
-<img src="assets/assets/works/illustration-06.JPG" width="100%" alt="Digital Illustration 02"/>
+<img src="assets/assets/works/illustration-06.JPG" width="100%" alt="Digital Illustration 04"/>
 
 </td>
+</tr>
+
+<tr>
 <td align="center" width="50%">
 
 **DIGITAL ILLUSTRATION — 05**
 
-<img src="assets/assets/works/illustration-07.JPG" width="100%" alt="Digital Illustration 02"/>
+<img src="assets/assets/works/illustration-07.JPG" width="100%" alt="Digital Illustration 05"/>
 
 </td>
 <td align="center" width="50%">
 
 **DIGITAL ILLUSTRATION — 06**
 
-<img src="assets/assets/works/illustration-08.JPG" width="100%" alt="Digital Illustration 02"/>
+<img src="assets/assets/works/illustration-08.JPG" width="100%" alt="Digital Illustration 06"/>
 
 </td>
-<td align="center" width="50%">
-
+</tr>
+</table>
 
 ---
 
