@@ -142,7 +142,9 @@ Comic Adaptation & Artwork: INSPARROW
 </td>
 <td align="center" width="50%">
 
+
 ---
+
 ### ORIGINAL CHARACTERS
 
 Explore my original character designs:
