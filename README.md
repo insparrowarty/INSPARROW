@@ -133,10 +133,15 @@ Comic Adaptation & Artwork: INSPARROW
 </table>
 
 ---
+### ORIGINAL CHARACTERS
 
-### CHARACTER PROJECTS
+Explore my original character designs:
 
-[MEI — KITSUNE](mei.md)  
+[VELIZAR & YARINA — Character Gallery](characters.md)
+
+---
+
+[MEI — KITSUNE](mei.md) · 
 Original character design · Character development · Costume design
 
 ---
