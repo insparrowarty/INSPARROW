@@ -99,7 +99,7 @@ Comic Adaptation & Artwork: INSPARROW
 
 **DIGITAL ILLUSTRATION — 01**
 
-<img src="assets/assets/works/illustration-01.JPG" width="100%" alt="Digital Illustration 01"/>
+<img src="assets/assets/works/illustration-03.JPG" width="100%" alt="Digital Illustration 01"/>
 
 </td>
 </tr>
@@ -109,18 +109,38 @@ Comic Adaptation & Artwork: INSPARROW
 
 **DIGITAL ILLUSTRATION — 02**
 
-<img src="assets/assets/works/illustration-02.JPG" width="100%" alt="Digital Illustration 02"/>
+<img src="assets/assets/works/illustration-04.JPG" width="100%" alt="Digital Illustration 02"/>
 
 </td>
 <td align="center" width="50%">
 
-**BOOK COVER DESIGN**
+**DIGITAL ILLUSTRATION — 03**
 
-<img src="assets/assets/works/book-cover-01.JPG" width="100%" alt="Book Cover"/>
+<img src="assets/assets/works/illustration-05.JPG" width="100%" alt="Digital Illustration 02"/>
 
 </td>
-</tr>
-</table>
+<td align="center" width="50%">
+
+**DIGITAL ILLUSTRATION — 04**
+
+<img src="assets/assets/works/illustration-06.JPG" width="100%" alt="Digital Illustration 02"/>
+
+</td>
+<td align="center" width="50%">
+
+**DIGITAL ILLUSTRATION — 05**
+
+<img src="assets/assets/works/illustration-07.JPG" width="100%" alt="Digital Illustration 02"/>
+
+</td>
+<td align="center" width="50%">
+
+**DIGITAL ILLUSTRATION — 06**
+
+<img src="assets/assets/works/illustration-08.JPG" width="100%" alt="Digital Illustration 02"/>
+
+</td>
+<td align="center" width="50%">
 
 ---
 ### ORIGINAL CHARACTERS
