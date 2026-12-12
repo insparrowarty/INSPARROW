@@ -96,16 +96,6 @@ Comic Adaptation & Artwork: INSPARROW
 <tr>
 <td align="center" width="50%">
 
-**CHARACTER DESIGN**
-
-<img src="assets/assets/works/character-design-01.JPG" width="100%" alt="Character Design"/>
-
-</td>
-<td align="center" width="50%">
-
-**COMIC ART — PAGE 02**
-
-<img src="assets/assets/works/comic-page-02.JPG" width="100%" alt="Comic Page 02"/>
 
 **DIGITAL ILLUSTRATION — 01**
 
