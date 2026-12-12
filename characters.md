@@ -8,11 +8,11 @@ A collection of original characters created and designed by INSPARROW.
 
 ## VELIZAR
 
-![Velizar](assets/assets/characters/VELIZAR.JPG)
+![Velizar](assets/assets/characters/velizar.JPG)
 
 ## YARINA
 
-![Yarina](assets/assets/characters/YARINA.JPG)
+![Yarina](assets/assets/characters/yarina.JPG)
 
 ---
 
